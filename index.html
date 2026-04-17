@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Taslim Mathakiya — Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+
+<body>
+
+<!-- ─── MOBILE TOPBAR ───────────────────────── -->
+<div id="mob-topbar">
+  <div class="mob-brand">Taslim<span>.</span></div>
+  <div id="ham-btn" onclick="toggleSidebar()">
+    <i class="bi bi-list"></i>
+  </div>
+</div>
+<div id="sb-overlay" onclick="toggleSidebar()"></div>
+
+<!-- ─── SIDEBAR ─────────────────────────────── -->
+<aside id="sidebar">
+
+  <div class="sidebar-avatar-wrap">
+    <div class="sidebar-av" style="width:100px;height:100px;margin:0 auto 12px">
+      <!-- Replace src with your actual image path -->
+      <img src="assets/" alt="Taslim"
+           style="width:100%;height:100%;border-radius:22px;object-fit:cover"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+      <span style="display:none">TM</span>
+    </div>
+    <div class="sidebar-name">Mathakiya Taslim</div>
+    <div class="sidebar-role">Full Stack Developer</div>
+    <div class="sidebar-socials">
+      <a href="https://www.linkedin.com/in/tasu-mathakiya-75037b35b/" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com" title="GitHub" target="_blank"><i class="bi bi-github"></i></a>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <a href="#hero"      class="nav-link active"  onclick="closeSidebar()"><i class="bi bi-house-fill"></i>Home</a>
+    <a href="#stats"     class="nav-link"          onclick="closeSidebar()"><i class="bi bi-bar-chart-fill"></i>Stats</a>
+    <a href="#skills"    class="nav-link"          onclick="closeSidebar()"><i class="bi bi-code-slash"></i>Skills</a>
+    <a href="#resume"    class="nav-link"          onclick="closeSidebar()"><i class="bi bi-file-earmark-text-fill"></i>Resume</a>
+    <a href="#portfolio" class="nav-link"          onclick="closeSidebar()"><i class="bi bi-grid-fill"></i>Portfolio</a>
+    <a href="#services"  class="nav-link"          onclick="closeSidebar()"><i class="bi bi-lightning-fill"></i>Services</a>
+    <a href="#why"       class="nav-link"          onclick="closeSidebar()"><i class="bi bi-star-fill"></i>Why Me</a>
+    <a href="#contact"   class="nav-link"          onclick="closeSidebar()"><i class="bi bi-envelope-fill"></i>Contact</a>
+  </nav>
+
+  <div class="sidebar-available">
+    <span class="dot"></span>
+    <span>Available for Projects</span>
+  </div>
+
+</aside>
+
+<!-- ─── MAIN CONTENT ─────────────────────────── -->
+<div id="main">
+
+ <section id="hero">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-7">
+        <div class="hero-tag fade-up">
+          <span style="width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block"></span>
+          Available for Freelance & Full-Time Roles
+        </div>
+
+        <h1 class="hero-h1 fade-up delay-1">
+          Hi, I'm<br>
+          <span class="typed-name">Mathakiya Taslim</span>
+        </h1>
+
+        <div class="hero-role fade-up delay-2">Full Stack Web Developer</div>
+
+        <p class="hero-desc fade-up delay-2">
+          A passionate fresher who builds <strong style="color:#fff">clean, responsive & modern</strong> web applications
+          using HTML, CSS, Bootstrap, JavaScript, PHP & Laravel. I turn ideas into learning projects and robust digital products.
+        </p>
+
+        <div class="hero-btns fade-up delay-3">
+          <a href="#portfolio" class="btn-primary-custom">
+            <i class="bi bi-grid-3x3-gap"></i>View Projects
+          </a>
+          <a href="#contact" class="btn-outline-custom">
+            <i class="bi bi-person-check"></i>Hire Me
+          </a>
+          <a href="#" class="btn-outline-custom" style="border-color:rgba(245,158,11,.3);color:#f59e0b">
+            <i class="bi bi-download"></i>Resume
+          </a>
+        </div>
+
+        <div class="hero-badges fade-up delay-4">
+          <span class="hero-badge"><i class="bi bi-phone"></i>Responsive Design</span>
+          <span class="hero-badge"><i class="bi bi-layers"></i>Laravel / PHP</span>
+          <span class="hero-badge"><i class="bi bi-bootstrap"></i>Bootstrap 5</span>
+          <span class="hero-badge"><i class="bi bi-shield-check"></i>Clean Code</span>
+        </div>
+      </div>
+
+      <div class="col-lg-5 d-none d-lg-flex">
+        <div class="hero-img-wrap w-100">
+          <div class="hero-img-ring">
+            <div class="hero-img-inner">
+              <img src="assets/img/mathakiya_taslim.png" alt="Taslim"
+                   onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+              <div class="hero-img-fallback" style="display:none">TM</div>
+            </div>
+          </div>
+
+          <div class="float-card float-card-1">
+            <div class="float-icon" style="background:rgba(16,185,129,.15)"><i class="bi bi-code-slash" style="color:#10b981"></i></div>
+            <div>
+              <div class="float-val">3+</div>
+              <div class="float-lbl">Projects Completed</div>
+            </div>
+          </div>
+
+          <div class="float-card float-card-2">
+            <div class="float-icon" style="background:rgba(56,189,248,.12)"><i class="bi bi-book" style="color:var(--accent)"></i></div>
+            <div>
+              <div class="float-val">150+</div>
+              <div class="float-lbl">Hours of Learning</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ═══════════════════════════════════ -->
+<section id="stats">
+  <div class="container">
+    <div class="row g-3 justify-content-center">
+
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-kanban"></i></div>
+          <div class="stat-val">3</div>
+          <div class="stat-lbl">Personal Projects</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-journal-bookmark"></i></div>
+          <div class="stat-val">1</div>
+          <div class="stat-lbl">Internship</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-clock-history"></i></div>
+          <div class="stat-val">150+</div>
+          <div class="stat-lbl">Hours of Learning</div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="bi bi-person-circle"></i></div>
+          <div class="stat-val">1</div>
+          <div class="stat-lbl">Team Member</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- ══ SKILLS ══════════════════════════════════ -->
+  <section id="skills">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <!-- Left Column: Section Info -->
+      <div class="col-lg-4">
+        <div class="section-tag"><i class="bi bi-code-slash"></i>My Expertise</div>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <div class="section-line"></div>
+        <p class="section-sub">
+          Proficient in modern frontend & backend technologies. Focused on writing clean, scalable,
+          and maintainable code with real-world project experience.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <span class="tech-tag"><i class="bi bi-filetype-html"></i>HTML5</span>
+          <span class="tech-tag"><i class="bi bi-filetype-css"></i>CSS3</span>
+          <span class="tech-tag"><i class="bi bi-bootstrap"></i>Bootstrap 5</span>
+          <span class="tech-tag"><i class="bi bi-filetype-js"></i>JavaScript</span>
+          <span class="tech-tag"><i class="bi bi-filetype-php"></i>PHP</span>
+          <span class="tech-tag"><i class="bi bi-layers"></i>Laravel</span>
+          <span class="tech-tag"><i class="bi bi-database"></i>MySQL</span>
+          <span class="tech-tag"><i class="bi bi-git"></i>Git</span>
+        </div>
+      </div>
+
+      <!-- Right Column: Skills Bars -->
+      <div class="col-lg-8">
+        <div class="row g-4">
+
+          <!-- Left Skills Column -->
+          <div class="col-md-6">
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">HTML5</span>
+                <span class="skill-pct">100%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:100%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">CSS3</span>
+                <span class="skill-pct">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:95%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Bootstrap 5</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:90%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Skills Column -->
+          <div class="col-md-6">
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">PHP</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">Laravel</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:75%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">jQuery</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:80%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">MySQL</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" style="width:80%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- ══ RESUME ══════════════════════════════════ -->
+  <section id="resume">
+    <div class="container">
+      <div class="text-center mb-5">
+        <div class="section-tag d-inline-flex"><i class="bi bi-file-earmark-text"></i>My Journey</div>
+        <h2 class="section-title">Education & <span>Experience</span></h2>
+        <div class="section-line mx-auto"></div>
+        <p class="section-sub mx-auto text-center">
+          Passionate Full Stack Developer with hands-on experience in building responsive, secure, and scalable web applications.
+        </p>
+      </div>
+
+      <div class="row g-5">
+
+        <!-- Left: Summary + Education -->
+        <div class="col-lg-6">
+
+          <div class="info-box mb-4">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <div class="float-icon" style="background:rgba(56,189,248,.1)"><i class="bi bi-person-fill" style="color:var(--accent)"></i></div>
+              <h6 class="fw-bold text-white mb-0" style="font-family:'Syne',sans-serif">Summary</h6>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="bi bi-person"></i></div>
+              <div><div class="info-lbl">Name</div><div class="info-val">Mathakiya Taslim</div></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="bi bi-geo-alt"></i></div>
+              <div><div class="info-lbl">Location</div><div class="info-val">Wankaner, Morbi, Gujarat</div></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="bi bi-telephone"></i></div>
+              <div><div class="info-lbl">Phone</div><div class="info-val">+91 99749 66144</div></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="bi bi-envelope"></i></div>
+              <div><div class="info-lbl">Email</div><div class="info-val">tasumathakiya01@gmail.com</div></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="bi bi-check-circle"></i></div>
+              <div><div class="info-lbl">Status</div><div class="info-val" style="color:var(--green)">Available for Work</div></div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-date"><i class="bi bi-mortarboard"></i>2022 — 2025</div>
+              <div class="timeline-title">Bachelor of Computer Application</div>
+              <div class="timeline-org">Saurashtra University, Rajkot, Gujarat</div>
+              <div class="timeline-desc">
+                Strong foundational knowledge in programming, web development, database management, and software engineering.
+              </div>
+              <div class="mt-2">
+                <span class="timeline-tag">Programming</span>
+                <span class="timeline-tag">Web Dev</span>
+                <span class="timeline-tag">Database</span>
+                <span class="timeline-tag">MVC</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Experience -->
+        <div class="col-lg-6">
+          <div class="timeline-item">
+            <div class="timeline-dot" style="background:var(--gold)"></div>
+            <div class="timeline-card">
+              <div class="timeline-date" style="background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.2);color:#f59e0b">
+                <i class="bi bi-briefcase"></i>May 2025 — Present
+              </div>
+              <div class="timeline-title">Full Stack Web Developer Trainee</div>
+              <div class="timeline-org" style="color:var(--gold)">eAirweb Technologies</div>
+              <div class="timeline-desc">
+                Intensive 6-month training in full stack development. Built responsive UIs and backend modules following MVC architecture.
+              </div>
+              <ul class="service-list mt-3">
+                <li><i class="bi bi-check-circle-fill"></i>Responsive UI with HTML, CSS, Bootstrap & JavaScript</li>
+                <li><i class="bi bi-check-circle-fill"></i>Dynamic functionality using jQuery & AJAX</li>
+                <li><i class="bi bi-check-circle-fill"></i>Backend development with PHP & Laravel (MVC)</li>
+                <li><i class="bi bi-check-circle-fill"></i>MySQL database design & CRUD operations</li>
+                <li><i class="bi bi-check-circle-fill"></i>RESTful API development & integration</li>
+              </ul>
+              <div class="mt-3">
+                <span class="timeline-tag">Laravel</span>
+                <span class="timeline-tag">PHP</span>
+                <span class="timeline-tag">jQuery</span>
+                <span class="timeline-tag">MySQL</span>
+                <span class="timeline-tag">Bootstrap</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PORTFOLIO ════════════════════════════════ -->
+ <section id="portfolio">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag d-inline-flex"><i class="bi bi-grid-3x3-gap"></i>My Work</div>
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+      <div class="section-line mx-auto"></div>
+    </div>
+
+    <!-- Filter tabs -->
+    <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web Apps</button>
+      <button class="filter-btn" data-filter="laravel">Laravel</button>
+      <button class="filter-btn" data-filter="ui">UI / Design</button>
+    </div>
+
+    <div class="row g-4" id="port-grid">
+
+      <!-- Project 1: HRMS Admin Panel (Work in Progress) -->
+      <div class="col-md-6 col-lg-4 port-item" data-cat="web">
+        <div class="port-card">
+          <div class="port-badge" style="background:#10b981;color:#fff;padding:3px 8px;border-radius:4px;font-size:0.75rem;position:absolute;top:10px;right:10px;">Work in Progress</div>
+          <div class="port-img-wrap">
+            <div class="port-img-placeholder">
+              <i class="bi bi-person-badge" style="color:#10b981"></i>
+            </div>
+            <div class="port-overlay">
+              <a href="#" class="port-link"><i class="bi bi-box-arrow-up-right"></i>View Project</a>
+            </div>
+          </div>
+          <div class="port-body">
+            <div class="port-cat">Web App</div>
+            <div class="port-title">HRMS Admin Panel</div>
+            <div class="port-desc">Full-featured HR management system with employee, payroll, attendance & leave modules. Currently in development.</div>
+            <div class="port-tags">
+              <span class="port-tag">Laravel</span>
+              <span class="port-tag">PHP</span>
+              <span class="port-tag">MySQL</span>
+              <span class="port-tag">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: GitHub Portfolio Design -->
+      <div class="col-md-6 col-lg-4 port-item" data-cat="ui">
+        <div class="port-card">
+          <div class="port-badge" style="background:#333;color:#fff;padding:3px 8px;border-radius:4px;font-size:0.75rem;position:absolute;top:10px;right:10px;">GitHub-Based</div>
+          <div class="port-img-wrap">
+            <div class="port-img-placeholder">
+              <i class="bi bi-github" style="color:#333"></i>
+            </div>
+            <div class="port-overlay">
+              <a href="https://github.com/mathakiyataslim" target="_blank" class="port-link">
+                <i class="bi bi-box-arrow-up-right"></i>View Design
+              </a>
+            </div>
+          </div>
+          <div class="port-body">
+            <div class="port-cat">UI / Design</div>
+            <div class="port-title">GitHub Portfolio Design</div>
+            <div class="port-desc">Designs based on projects and UI concepts from my GitHub portfolio.</div>
+            <div class="port-tags">
+              <span class="port-tag">HTML</span>
+              <span class="port-tag">CSS</span>
+              <span class="port-tag">Bootstrap</span>
+              <span class="port-tag">UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  
+      <!-- Project 3: CRUD Basic Inventory -->
+      <div class="col-md-6 col-lg-4 port-item" data-cat="web">
+        <div class="port-card">
+          <div class="port-img-wrap">
+            <div class="port-img-placeholder">
+              <i class="bi bi-kanban" style="color:#8b5cf6"></i>
+            </div>
+            <div class="port-overlay">
+              <a href="#" class="port-link"><i class="bi bi-box-arrow-up-right"></i>View Project</a>
+            </div>
+          </div>
+          <div class="port-body">
+            <div class="port-cat">Web App</div>
+            <div class="port-title">CRUD Basic Inventory</div>
+            <div class="port-desc">A simple inventory management system with full CRUD operations for products and stock management.</div>
+            <div class="port-tags">
+              <span class="port-tag">PHP</span>
+              <span class="port-tag">MySQL</span>
+              <span class="port-tag">Bootstrap</span>
+              <span class="port-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- ══ SERVICES ════════════════════════════════ -->
+  <section id="services">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag d-inline-flex"><i class="bi bi-lightning-charge"></i>What I Do</div>
+      <h2 class="section-title">My <span>Services</span></h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-sub mx-auto text-center">
+        I bridge the gap between sophisticated design and robust backend architecture —
+        building scalable, high-performance web applications.
+      </p>
+    </div>
+
+    <div class="row g-4 mb-5">
+
+      <!-- Service 1: Frontend Development -->
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon" style="background:rgba(56,189,248,.1);border-color:rgba(56,189,248,.2)">
+            <i class="bi bi-layout-text-window-reverse" style="color:#38bdf8"></i>
+          </div>
+          <div class="service-title">Frontend Development</div>
+          <div class="service-desc">Pixel-perfect, responsive UIs that work flawlessly across all devices and screen sizes.</div>
+          <ul class="service-list">
+            <li><i class="bi bi-check-circle-fill"></i>HTML5 & CSS3 Semantic Layouts</li>
+            <li><i class="bi bi-check-circle-fill"></i>Bootstrap 5 Mobile-First Design</li>
+            <li><i class="bi bi-check-circle-fill"></i>JavaScript & jQuery Interactivity</li>
+            <li><i class="bi bi-check-circle-fill"></i>Smooth Animations & Transitions</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 2: Backend Development -->
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon" style="background:rgba(16,185,129,.1);border-color:rgba(16,185,129,.2)">
+            <i class="bi bi-server" style="color:#10b981"></i>
+          </div>
+          <div class="service-title">Backend Development</div>
+          <div class="service-desc">Robust, secure server-side logic using Laravel & PHP following best MVC practices.</div>
+          <ul class="service-list">
+            <li><i class="bi bi-check-circle-fill"></i>Laravel MVC Architecture</li>
+            <li><i class="bi bi-check-circle-fill"></i>RESTful API Development</li>
+            <li><i class="bi bi-check-circle-fill"></i>MySQL Database Design</li>
+            <li><i class="bi bi-check-circle-fill"></i>Authentication & Security</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 3: Responsive Design -->
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon" style="background:rgba(139,92,246,.1);border-color:rgba(139,92,246,.2)">
+            <i class="bi bi-phone" style="color:#8b5cf6"></i>
+          </div>
+          <div class="service-title">Responsive Design</div>
+          <div class="service-desc">Every project I build is fully responsive — tested on mobile, tablet, and desktop.</div>
+          <ul class="service-list">
+            <li><i class="bi bi-check-circle-fill"></i>Mobile-First Approach</li>
+            <li><i class="bi bi-check-circle-fill"></i>Cross-Browser Compatible</li>
+            <li><i class="bi bi-check-circle-fill"></i>Bootstrap Grid System</li>
+            <li><i class="bi bi-check-circle-fill"></i>Performance Optimized</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 4: Full Stack Solutions -->
+      <div class="col-md-6 col-lg-3">
+        <div class="service-card">
+          <div class="service-icon" style="background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.2)">
+            <i class="bi bi-gear-wide-connected" style="color:#f59e0b"></i>
+          </div>
+          <div class="service-title">Full Stack Solutions</div>
+          <div class="service-desc">End-to-end web application development from concept to deployment.</div>
+          <ul class="service-list">
+            <li><i class="bi bi-check-circle-fill"></i>CRUD Applications</li>
+            <li><i class="bi bi-check-circle-fill"></i>Admin Dashboards</li>
+            <li><i class="bi bi-check-circle-fill"></i>E-Commerce Portals</li>
+            <li><i class="bi bi-check-circle-fill"></i>HRMS & ERP Systems</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Process -->
+    <div class="text-center mb-4">
+      <h4 class="fw-bold text-white" style="font-family:'Syne',sans-serif">The Development Lifecycle</h4>
+      <p style="font-size:.83rem;color:var(--text-muted)">My structured approach to every project</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">01</div>
+          <div class="process-title">Schema & Plan</div>
+          <div class="process-desc">Architecture & database design</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">02</div>
+          <div class="process-title">Clean Code</div>
+          <div class="process-desc">Laravel MVC & AJAX</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">03</div>
+          <div class="process-title">Test & Review</div>
+          <div class="process-desc">Quality assurance</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="process-step">
+          <div class="process-num">04</div>
+          <div class="process-title">Deploy & Scale</div>
+          <div class="process-desc">Launch & optimise</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- ══ WHY HIRE ME ══════════════════════════════ -->
+<section id="why">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag d-inline-flex"><i class="bi bi-star-fill"></i>Why Choose Me</div>
+      <h2 class="section-title">Why <span>Hire Me?</span></h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-sub mx-auto text-center">I don't just write code — I build reliable digital infrastructure.</p>
+    </div>
+
+    <div class="row g-4 mb-4">
+
+      <!-- Reason 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card">
+          <div class="why-icon"><i class="bi bi-diagram-3-fill"></i></div>
+          <div class="why-title">Clean Architecture</div>
+          <div class="why-desc">I follow MVC pattern in Laravel to ensure code is maintainable, readable, and scalable for future updates.</div>
+        </div>
+      </div>
+
+      <!-- Reason 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card">
+          <div class="why-icon"><i class="bi bi-speedometer2"></i></div>
+          <div class="why-title">Performance & Speed</div>
+          <div class="why-desc">Using AJAX and jQuery, I optimize web requests for fast loading times and a smooth, app-like user experience.</div>
+        </div>
+      </div>
+
+      <!-- Reason 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card">
+          <div class="why-icon"><i class="bi bi-shield-check-fill"></i></div>
+          <div class="why-title">Modern Security</div>
+          <div class="why-desc">Security is a priority. CSRF protection, input validation, and secure auth are standard in every project.</div>
+        </div>
+      </div>
+
+      <!-- Reason 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card">
+          <div class="why-icon"><i class="bi bi-phone-fill"></i></div>
+          <div class="why-title">Fully Responsive</div>
+          <div class="why-desc">Every UI I build is tested on mobile, tablet, and desktop — pixel-perfect on all screen sizes.</div>
+        </div>
+      </div>
+
+      <!-- Reason 5 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card">
+          <div class="why-icon"><i class="bi bi-clock-fill"></i></div>
+          <div class="why-title">On-Time Delivery</div>
+          <div class="why-desc">I respect deadlines and communicate proactively throughout the project to ensure timely delivery.</div>
+        </div>
+      </div>
+
+      <!-- Reason 6 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="why-card">
+          <div class="why-icon"><i class="bi bi-chat-dots-fill"></i></div>
+          <div class="why-title">Clear Communication</div>
+          <div class="why-desc">I maintain transparent communication, regular updates, and am always available for feedback.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Tech stack -->
+    <div class="tech-stack-bar">
+      <span style="font-size:.75rem;color:var(--text-muted);font-weight:700;margin-right:8px">TECH STACK:</span>
+      <span class="tech-tag"><i class="bi bi-hash"></i>Laravel_Expert</span>
+      <span class="tech-tag"><i class="bi bi-hash"></i>FullStack_PHP</span>
+      <span class="tech-tag"><i class="bi bi-hash"></i>Bootstrap5_UI</span>
+      <span class="tech-tag"><i class="bi bi-hash"></i>AJAX_Flow</span>
+      <span class="tech-tag"><i class="bi bi-hash"></i>MySQL_Pro</span>
+      <span class="tech-tag"><i class="bi bi-hash"></i>Clean_Code</span>
+      <span class="tech-tag"><i class="bi bi-hash"></i>Responsive_Design</span>
+    </div>
+  </div>
+</section>
+  <!-- ══ CONTACT ══════════════════════════════════ -->
+ <section id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="section-tag d-inline-flex"><i class="bi bi-envelope"></i>Get In Touch</div>
+      <h2 class="section-title">Let's <span>Work Together</span></h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-sub mx-auto text-center">
+        Available for freelance opportunities and full-stack roles. Let's build something robust together.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Info -->
+      <div class="col-lg-5">
+        <div class="contact-info-card mb-4">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <div class="contact-lbl">Address</div>
+              <div class="contact-val">Wankaner, Morbi, Gujarat</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <div class="contact-lbl">Phone</div>
+              <div class="contact-val">+91 99749 66144</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <div class="contact-lbl">Email</div>
+              <div class="contact-val">tasumathakiya01@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <div class="contact-lbl">Availability</div>
+              <div class="contact-val" style="color:var(--green)">Mon – Sat, 9AM – 7PM IST</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social links -->
+        <div class="d-flex gap-2 flex-wrap">
+          <a href="#" class="btn-outline-custom" style="padding:8px 16px;font-size:.78rem">
+            <i class="bi bi-github"></i>GitHub
+          </a>
+          <a href="#" class="btn-outline-custom" style="padding:8px 16px;font-size:.78rem">
+            <i class="bi bi-linkedin"></i>LinkedIn
+          </a>
+          <a href="#" class="btn-outline-custom" style="padding:8px 16px;font-size:.78rem">
+            <i class="bi bi-twitter-x"></i>Twitter
+          </a>
+          <a href="#" class="btn-outline-custom" style="padding:8px 16px;font-size:.78rem">
+            <i class="bi bi-instagram"></i>Instagram
+          </a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="col-lg-7">
+        <div class="contact-form">
+          <form action="" method="POST">
+            <div class="row g-3 mb-3">
+              <div class="col-md-6">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control" name="name" placeholder="John Doe" required/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" name="email" placeholder="john@email.com" required/>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Subject</label>
+              <input type="text" class="form-control" name="subject" placeholder="Project enquiry…" required/>
+            </div>
+            <div class="mb-4">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn-send">
+              <i class="bi bi-send-fill"></i>Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- ══ FOOTER ═══════════════════════════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <p>© 2026 All Rights Reserved by <strong>Taslim Mathakiya</strong></p>
+      <p style="margin-top:6px;font-size:.72rem">
+        Fuelled by <strong style="color:#fff">Caffeine</strong> & <strong style="color:#fff">Clean Code.</strong>
+        Built with <i class="bi bi-heart-fill" style="color:#ef4444"></i> using Bootstrap 5
+      </p>
+    </div>
+  </footer>
+
+</div><!-- /main -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
